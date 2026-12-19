@@ -9,7 +9,7 @@ int main(void)
     printf("Bilgisayara Giriş sınıfı merhaba diyor!\n");
 
     /* ---- BURAYA EKLEYİN ---- */
-
+printf("Labaratuvar 103");
     /* ---- BURAYA EKLEYİN (bitiş) ---- */
 
     return 0;
