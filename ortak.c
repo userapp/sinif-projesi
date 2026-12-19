@@ -6,6 +6,7 @@
 
 int main(void)
 {
+   printf("Labaratuvar 103");
     printf("Bilgisayara Giriş sınıfı merhaba diyor!\n");
 
     /* ---- BURAYA EKLEYİN ---- */
